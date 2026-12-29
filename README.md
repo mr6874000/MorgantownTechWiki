@@ -22,7 +22,7 @@ All changes go through a **branch + Pull Request (PR)** so nothing gets overwrit
 
 ### Option A: Using the GitHub Web Editor (No Git Required)
 
-1. Navigate to the folder where your page belongs (or stay at the repo root if you're creating a new folder).
+1. Navigate to the one of the six category folders where your page belongs.
 2. Click **Add file** → **Create new file**.
 3. Enter a filename using lowercase letters and hyphens, ending in `.md` (for example, `guides/example-topic.md`—typing `/` creates a folder automatically).
 4. Write your page in Markdown.
@@ -41,7 +41,7 @@ All changes go through a **branch + Pull Request (PR)** so nothing gets overwrit
    ```bash
    git checkout -b add-example-topic
    ```
-3. Add your `.md` file in the appropriate folder, preview it locally if you like, and commit your changes:
+3. Add your `.md` file in the appropriate one of the six category folders, preview it locally if you like, and commit your changes:
    ```bash
    git add path/to/your-page.md
    git commit -m "Add guide for example topic"
@@ -65,20 +65,20 @@ Keep edits **small and focused** (one fix or update per PR) so they are quick to
 
 ---
 
-## Suggested Folder Structure
+## Folder Structure
 
-Use these folders as a starting point to keep things organized—they are guidelines, not hard law. If a topic doesn't fit cleanly, put it where it makes the most sense or suggest a new folder in your PR.
+These six folders are the wiki structure. Every new page goes in exactly one of them, in the folder that best fits its topic. Each folder has its own `README.md` describing what belongs there and listing its pages. Do not create new top-level folders or add wiki pages at the repo root—if a topic does not fit any existing folder, say so in the PR description and wait for maintainer approval before adding a new folder.
 
-- `guides/` — Step-by-step how-tos and walkthroughs
-- `networking/` — Routers, Wi-Fi, home labs, DNS, VPNs, and connectivity notes
-- `hardware/` — Builds, repairs, peripherals, microcontrollers, and local hardware notes
-- `software/` — Tools, OS tips, self-hosting, dev environments, and configs
-- `troubleshooting/` — Common errors, gotchas, and how they were solved
-- `resources/` — Local tech groups, learning materials, and useful reference links
+- [guides/](guides/README.md) — Step-by-step how-tos and walkthroughs
+- [networking/](networking/README.md) — Routers, Wi-Fi, home labs, DNS, VPNs, and connectivity notes
+- [hardware/](hardware/README.md) — Builds, repairs, peripherals, microcontrollers, and local hardware notes
+- [software/](software/README.md) — Tools, OS tips, self-hosting, dev environments, and configs
+- [troubleshooting/](troubleshooting/README.md) — Common errors, gotchas, and how they were solved
+- [resources/](resources/README.md) — Local tech groups, learning materials, and useful reference links
 
 ### Index
 
-> This repo is brand new! As pages are merged, add links to them here (or in a future `INDEX.md`) so readers can jump straight to key topics.
+> Individual pages are listed in each category folder's `README.md` (under **Pages in This Folder**). This Index is for cross-cutting or key pages only.
 
 - *(No pages yet — open a PR to add the first one!)*
 
